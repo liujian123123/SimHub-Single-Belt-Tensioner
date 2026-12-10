@@ -1,0 +1,85 @@
+{
+  "confirmed_mm": {
+    "opening_width": 70,
+    "seat_depth": 45,
+    "outer_height": 40
+  },
+  "provisional_mm": {
+    "clamp_gap_range": [
+      35,
+      55
+    ],
+    "screw_major_diameter": 14,
+    "screw_pitch": 4,
+    "screw_length_under_head": 90,
+    "nut_thickness": 12,
+    "nut_across_flats": 26,
+    "through_hole": 15,
+    "screw_center_spacing": 54,
+    "contact_pad_width": 5,
+    "contact_pad_height": 16
+  },
+  "checks": [
+    {
+      "file": "01_front_clamp.stl",
+      "qty": 1,
+      "bounds_mm": [
+        88.0,
+        24.0,
+        6.0
+      ],
+      "watertight": true
+    },
+    {
+      "file": "02_rear_clamp_with_roller_holder.stl",
+      "qty": 1,
+      "bounds_mm": [
+        88.0,
+        76.0,
+        53.0
+      ],
+      "watertight": true
+    },
+    {
+      "file": "03_printed_screw_D14_P4_L90.stl",
+      "qty": 2,
+      "bounds_mm": [
+        24.0,
+        20.784608840942383,
+        94.0
+      ],
+      "watertight": true
+    },
+    {
+      "file": "04_printed_nut_clear035.stl",
+      "qty": 2,
+      "bounds_mm": [
+        26.0,
+        30.022214889526367,
+        12.0
+      ],
+      "watertight": true
+    },
+    {
+      "file": "TEST_short_screw_L20.stl",
+      "qty": 1,
+      "bounds_mm": [
+        24.0,
+        20.784608840942383,
+        24.0
+      ],
+      "watertight": true
+    },
+    {
+      "file": "TEST_nut_clear025.stl",
+      "qty": 1,
+      "bounds_mm": [
+        26.0,
+        30.022214889526367,
+        12.0
+      ],
+      "watertight": true
+    }
+  ],
+  "status": "EMPTY FIT PROTOTYPE ONLY: actual contact contour, belt clearance, torque and load not verified"
+}

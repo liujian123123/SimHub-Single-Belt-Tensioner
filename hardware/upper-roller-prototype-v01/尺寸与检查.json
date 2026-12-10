@@ -1,0 +1,73 @@
+{
+  "parameters": {
+    "belt_face_mm": 64,
+    "roller_diameter_mm": 26,
+    "flange_diameter_mm": 32,
+    "roller_length_mm": 74,
+    "bracket_inner_gap_mm": 76,
+    "bracket_width_mm": 88,
+    "shaft_nominal_diameter_mm": 9.8,
+    "roller_bore_mm": 10.4,
+    "seat_opening_mm": 70,
+    "seat_clamp_depth_mm": 45,
+    "seat_outer_height_mm": 40
+  },
+  "checks": [
+    {
+      "file": "01_bracket.stl",
+      "quantity_per_module": 1,
+      "extents_mm": [
+        88.0,
+        48.0,
+        45.0
+      ],
+      "volume_mm3": 54085.343559986104,
+      "watertight": true
+    },
+    {
+      "file": "02_roller.stl",
+      "quantity_per_module": 1,
+      "extents_mm": [
+        32.0,
+        32.0,
+        74.0
+      ],
+      "volume_mm3": 34873.50232919132,
+      "watertight": true
+    },
+    {
+      "file": "03_axle.stl",
+      "quantity_per_module": 1,
+      "extents_mm": [
+        96.69999694824219,
+        14.0,
+        9.800000190734863
+      ],
+      "volume_mm3": 7286.765036138306,
+      "watertight": true
+    },
+    {
+      "file": "04_retaining_clip.stl",
+      "quantity_per_module": 1,
+      "extents_mm": [
+        16.0,
+        15.241276741027832,
+        2.0
+      ],
+      "volume_mm3": 237.7085355636867,
+      "watertight": true
+    },
+    {
+      "file": "05_washer.stl",
+      "quantity_per_module": 2,
+      "extents_mm": [
+        16.0,
+        16.0,
+        0.800000011920929
+      ],
+      "volume_mm3": 90.2426152893233,
+      "watertight": true
+    }
+  ],
+  "assembly_interference_mm3": 0
+}

@@ -1,0 +1,72 @@
+{
+  "version": "v07 two printed pieces, side-wall vents, all three electronics inside 180x180 footprint",
+  "outer_assembled_mm_excluding_gland_and_cables": [
+    174,
+    170,
+    118
+  ],
+  "source_dimensions_mm": {
+    "LRS-150-24": [
+      159,
+      97,
+      30
+    ],
+    "generic_DM556_nominal": [
+      118,
+      75.5,
+      34
+    ],
+    "Nano_breadboard_estimated_occupied": [
+      85,
+      50,
+      55
+    ]
+  },
+  "layout": {
+    "PSU": "flat on 5 mm pads, terminal screws accessible from top",
+    "DM556": "vertical against rear wall",
+    "Nano_breadboard": "vertical, tied to inside of removable lid above PSU",
+    "AC_entry": "M20 gland hole in 24 mm recessed side pocket; external gland cap must fit"
+  },
+  "print_count": 2,
+  "side_vents": "right side multiple rounded slots; left side only rear slots, mains area solid",
+  "model_checks": [
+    {
+      "file": "01_一体底座.stl",
+      "print_extents_mm": [
+        174.0,
+        170.0,
+        114.0
+      ],
+      "watertight": true,
+      "components": 1,
+      "volume_mm3": 481987.8
+    },
+    {
+      "file": "02_一体上盖_含面包板支架.stl",
+      "print_extents_mm": [
+        174.0,
+        170.0,
+        71.0
+      ],
+      "watertight": true,
+      "components": 1,
+      "volume_mm3": 159710.8
+    }
+  ],
+  "occupied_volume_intersection_mm3": {
+    "PSU/base": 0.0,
+    "PSU/lid": 0.0,
+    "DM556/base": 0.0,
+    "DM556/lid": 0.0,
+    "Nano+breadboard/base": 0.0,
+    "Nano+breadboard/lid": 0.0
+  },
+  "physical_checks_before_mains": [
+    "PSU side M3 hole positions and screw depth",
+    "generic DM556 actual holes and connector clearance",
+    "breadboard plus jumper clearance and cable slack",
+    "AC cord gland grip, <=24 mm cap protrusion and routing to L/N/FG",
+    "earth bond, insulation, air clearance and heat rise"
+  ]
+}

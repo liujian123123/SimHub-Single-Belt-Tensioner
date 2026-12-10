@@ -1,0 +1,123 @@
+{
+  "parts": [
+    {
+      "file": "01_integrated_body.stl",
+      "qty": 1,
+      "bounds_mm": [
+        145.0,
+        171.0,
+        100.0
+      ],
+      "watertight": true
+    },
+    {
+      "file": "02_lower_pipe_clamp.stl",
+      "qty": 2,
+      "bounds_mm": [
+        20.0,
+        94.0,
+        29.299999237060547
+      ],
+      "watertight": true
+    },
+    {
+      "file": "03_lever_R66.stl",
+      "qty": 1,
+      "bounds_mm": [
+        100.0,
+        44.0,
+        20.0
+      ],
+      "watertight": true
+    },
+    {
+      "file": "04_magnet_cover_D4.stl",
+      "qty": 1,
+      "bounds_mm": [
+        14.0,
+        20.0,
+        1.1999969482421875
+      ],
+      "watertight": true
+    },
+    {
+      "file": "05_hall_adjustable_carriage.stl",
+      "qty": 1,
+      "bounds_mm": [
+        16.0,
+        22.0,
+        7.5
+      ],
+      "watertight": true
+    },
+    {
+      "file": "06_hall_shim_05.stl",
+      "qty": 1,
+      "bounds_mm": [
+        16.0,
+        22.0,
+        0.5
+      ],
+      "watertight": true
+    },
+    {
+      "file": "07_hall_shim_10.stl",
+      "qty": 1,
+      "bounds_mm": [
+        16.0,
+        22.0,
+        1.0
+      ],
+      "watertight": true
+    },
+    {
+      "file": "08_M8_spacer_3mm.stl",
+      "qty": 2,
+      "bounds_mm": [
+        16.0,
+        16.0,
+        3.0
+      ],
+      "watertight": true
+    },
+    {
+      "file": "09_wire_clip.stl",
+      "qty": 1,
+      "bounds_mm": [
+        10.0,
+        12.0,
+        3.0
+      ],
+      "watertight": true
+    },
+    {
+      "file": "10_motor_fit_shim_05.stl",
+      "qty": 1,
+      "bounds_mm": [
+        20.0,
+        56.0,
+        0.5
+      ],
+      "watertight": true
+    }
+  ],
+  "main_installed_bounds_mm": [
+    145.0,
+    100.0,
+    171.0
+  ],
+  "floor_clearance_lower_clamp_mm": 4.7,
+  "motor_axis_height_mm": 150,
+  "rear_support": {
+    "x": [
+      18,
+      38
+    ],
+    "body_nominal_bottom_z": 121.5,
+    "support_top_z": 121,
+    "optional_shim": 0.5,
+    "side_clearance_each": 0.5
+  },
+  "sweep_10degree_interference_results": [],
+  "scope": "Geometric checks only, excludes belt tabs, fasteners, cables, heat and load deformation"
+}

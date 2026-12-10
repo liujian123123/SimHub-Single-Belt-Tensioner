@@ -1,0 +1,164 @@
+{
+  "parts": [
+    {
+      "file": "01_original_pipe_body.stl",
+      "qty": 1,
+      "bounds_mm": [
+        148.5,
+        92.0,
+        55.0
+      ],
+      "watertight": true,
+      "print_bounds_mm": [
+        160.0,
+        92.0,
+        60.0
+      ],
+      "volume_cm3": 329.4722302381747
+    },
+    {
+      "file": "02_lower_pipe_cap.stl",
+      "qty": 2,
+      "bounds_mm": [
+        20.0,
+        92.0,
+        29.299999237060547
+      ],
+      "watertight": true
+    },
+    {
+      "file": "03_original_lever_14mm.stl",
+      "qty": 1,
+      "bounds_mm": [
+        39.99866485595703,
+        95.98390197753906,
+        20.0
+      ],
+      "watertight": true
+    },
+    {
+      "file": "04_round_magnet_cover.stl",
+      "qty": 1,
+      "bounds_mm": [
+        10.0,
+        27.5,
+        1.6000003814697266
+      ],
+      "watertight": true
+    },
+    {
+      "file": "09_belt_spacer_3mm.stl",
+      "qty": 1,
+      "bounds_mm": [
+        16.0,
+        16.0,
+        3.0
+      ],
+      "watertight": true
+    },
+    {
+      "file": "10_belt_spacer_2mm.stl",
+      "qty": 1,
+      "bounds_mm": [
+        16.0,
+        16.0,
+        2.0
+      ],
+      "watertight": true
+    },
+    {
+      "file": "11_wire_clip.stl",
+      "qty": 1,
+      "bounds_mm": [
+        10.0,
+        12.0,
+        3.0
+      ],
+      "watertight": true
+    },
+    {
+      "file": "TEST_motor_interface.stl",
+      "qty": 1,
+      "bounds_mm": [
+        67.0,
+        67.0,
+        2.0
+      ],
+      "watertight": true
+    }
+  ],
+  "sweep_step_deg": 5,
+  "sweep_intersections": [],
+  "static_intersections": [],
+  "motor_axis_height_mm": 150,
+  "motor_face_x": 8,
+  "lever_axial_extent": [
+    -28,
+    -8
+  ],
+  "nominal_hall_face_to_magnet_mm": 3.5,
+  "magnet_cover_to_carrier_gap_mm": 1.4,
+  "hall_ring_radius_mm": 41,
+  "hall_ring_mount_radius_mm": 33.333013665133855,
+  "clamp_floor_clearance_mm": 4.7,
+  "nominal_axis_envelope_mm": 191,
+  "tabs_are_reference_only": true,
+  "not_validated": [
+    "actual belt tabs and wires",
+    "load/temperature/slip/fatigue",
+    "magnet triggering",
+    "keyed motor shaft vs plain-bore bought hub",
+    "firmware calibration"
+  ],
+  "reinforcement": {
+    "filled_band_z": [
+      91,
+      105
+    ],
+    "upper_arc_inner_radius": 25.3,
+    "upper_arc_outer_radius": 33.3,
+    "upper_wall_min_design_mm": 8,
+    "upper_ear_z": [
+      35,
+      47
+    ],
+    "upper_ear_thickness_mm": 12,
+    "concave_blend_radius_mm": 4,
+    "continuous_axial_width_mm": 55,
+    "old_base_groove_band_filled": true,
+    "nut_access_envelope_checked": true,
+    "lower_cap_unchanged": true,
+    "pipe_split_gap_mm": 1,
+    "lower_floor_clearance_mm": 4.7,
+    "clamp_bolt_candidate": "M5x30"
+  },
+  "motor_insertion": {
+    "direction": "from rear along motor axis",
+    "full_square_relief_mm": [
+      58.2,
+      58.2
+    ],
+    "passage_x_mm": [
+      8,
+      55.1
+    ],
+    "front_flange_sweep_step_mm": 1,
+    "front_flange_sweep_max_shift_mm": 60,
+    "intersection_mm3": 0,
+    "changed_file": "01_original_pipe_body.stl",
+    "load_validated": false
+  },
+  "hall_mount_v09": {
+    "adjust_ring_removed": true,
+    "sensor_carrier_integrated_into_body": true,
+    "sensor_pocket_mm": [
+      5.2,
+      6,
+      4.1
+    ],
+    "sensor_front_x_mm": -5,
+    "magnet_nominal_z_mm": 187,
+    "no_mechanical_phase_adjustment": true,
+    "real_sensor_and_magnet_fit_not_verified": true
+  }
+}
