@@ -14,11 +14,14 @@ Arduino Nano + DM556 + 15:1 减速步进电机的单电机原型，使用线性�
 6. [验证状态与使用边界](docs/06-validation.md)
 7. [第三方来源与授权说明](THIRD_PARTY.md)
 
+若想使用不需额外 Motion 许可的 SimHub 旧版“紧张电机”插件，另见[单轴 Legacy 试验固件与切换说明](docs/07-legacy-plugin.md)。该版本尚未在本机完成实机验证，不替换默认 v19。
+
 ## 目录
 
 | 路径 | 内容 |
 | --- | --- |
 | [`firmware/BeltTensionner`](firmware/BeltTensionner) | 当前可工作的单轴 v19 Arduino 源码；包含其原有 FastAccelStepper 源码副本 |
+| [`firmware/LegacyBeltTensionner`](firmware/LegacyBeltTensionner) | 适配旧版“紧张电机”插件的单轴试验固件；与 Motion v19 协议不同 |
 | [`hardware/original-style-v09`](hardware/original-style-v09) | 基于 SimHub 原版结构修改的圆管主体、摇臂等；与一体托座二选一 |
 | [`hardware/integrated-base-v03`](hardware/integrated-base-v03) | 一体托座和可调霍尔座；另一种下部机构方案 |
 | [`hardware/upper-roller-prototype-v01`](hardware/upper-roller-prototype-v01) | 独立上部滚轮空载装配样件 |
