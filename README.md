@@ -14,7 +14,7 @@ Arduino Nano + DM556 + 15:1 减速步进电机的单电机原型，使用线性�
 6. [验证状态与使用边界](docs/06-validation.md)
 7. [第三方来源与授权说明](THIRD_PARTY.md)
 
-若想使用不需额外 Motion 许可的 SimHub 旧版“紧张电机”插件，另见[单轴 Legacy 试验固件与切换说明](docs/07-legacy-plugin.md)。该版本尚未在本机完成实机验证，不替换默认 v19。
+若想使用不需额外 Motion 许可的 SimHub 旧版“紧张电机”插件，另见[单轴 Legacy 试验固件与切换说明](docs/07-legacy-plugin.md)。该版本已通过 Mac 直连空载寻零和小角度往返，尚待 SimHub 游戏遥测验证；不替换默认 v19。
 
 ## 目录
 
