@@ -1,6 +1,6 @@
 # 免费版 SimHub“紧张电机”插件：单轴试验固件
 
-`firmware/LegacyBeltTensionner` 是根据 [SimHub 官方 Legacy 固件](https://www.simhubdash.com/diy-belt-tensionner/)改造的单电机版本。**2026-12-11 已通过 Arduino Nano 旧引导程序目标编译、上传回读校验、Mac 直连空载寻零，以及 `M1 2048` / `M1 0` 约 9°往返；尚未确认 SimHub 游戏遥测的 M1 正负号。**已实测正常的 Motion v19 固件保留在 `firmware/BeltTensionner`；两种固件不能互换插件使用。
+`firmware/LegacyBeltTensionner` 是根据 [SimHub 官方 Legacy 固件](https://www.simhubdash.com/diy-belt-tensionner/)改造的单电机版本。**2026-12-11 已通过 Arduino Nano 旧引导程序目标编译、上传回读校验、Mac 直连空载寻零、`M1 2048` / `M1 0` 约 9°往返，以及 Windows 上 Legacy 插件连接和自动寻零；尚未确认游戏刹车遥测的 M1 正负号。**已实测正常的 Motion v19 固件保留在 `firmware/BeltTensionner`；两种固件不能互换插件使用。
 
 ## 与当前装置匹配的设置
 
